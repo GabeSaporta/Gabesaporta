@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="435" height="70"
+     viewBox="0 0 435 70">
+
+  <defs>
+    <linearGradient id="fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#977E80"/>
+      <stop offset="50%" stop-color="#594044"/>
+      <stop offset="100%" stop-color="#100909"/>
+    </linearGradient>
+
+    <clipPath id="reveal">
+      <rect x="0" y="0" width="0" height="70">
+        <animate
+          attributeName="width"
+          values="0;15;30;45;60;75;90;105;120;135;150;165;180;195;210;225;240;255;270;285;300;315;330;345;360;375;390;405;420;435;435;0"
+          keyTimes="0;0.032;0.064;0.096;0.128;0.16;0.192;0.224;0.256;0.288;0.32;0.352;0.384;0.416;0.448;0.48;0.512;0.544;0.576;0.608;0.64;0.672;0.704;0.736;0.768;0.8;0.832;0.864;0.896;0.928;0.97;1"
+          dur="6s"
+          repeatCount="indefinite"
+          calcMode="discrete"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <text x="50%" y="50%"
+        text-anchor="middle"
+        dominant-baseline="middle"
+        font-family="cursive"
+        font-size="38"
+        fill="url(#fade)"
+        clip-path="url(#reveal)">i make them good girls go bad</text>
+
+</svg>
